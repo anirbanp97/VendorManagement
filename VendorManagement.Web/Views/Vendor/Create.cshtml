@@ -1,0 +1,33 @@
+﻿@model VendorManagement.Core.DTOs.VendorCreateDto
+@{
+    ViewData["Title"] = "Add Vendor";
+}
+
+<div class="card shadow p-3">
+    <h4>@ViewData["Title"]</h4>
+    <form asp-action="Create" method="post" id="vendorForm">
+        <div class="mb-3">
+            <label>Vendor Code</label>
+            <input asp-for="VendorCode" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Vendor Name</label>
+            <input asp-for="VendorName" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Email</label>
+            <input asp-for="VendorEmail" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Country</label>
+            <input asp-for="CountryName" class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a href="/Vendor" class="btn btn-secondary">Back</a>
+    </form>
+</div>
+
+@section Scripts {
+    <script src="~/js/vendor-form.js"></script>
+}
+

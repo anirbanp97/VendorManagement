@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Vendor List";
+}
+<div class="card shadow p-3">
+    <h4 class="mb-3">Vendor Management</h4>
+
+    <div id="searchContainer">
+        @Html.Partial("_VendorSearchPartial")
+    </div>
+
+    <div id="vendorListContainer">
+        @Html.Partial("_VendorListPartial", new List<VendorManagement.Core.DTOs.VendorDto>())
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/vendor-list.js"></script>
+}
+
+
